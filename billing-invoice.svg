@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="800" height="600">
+  <rect width="100%" height="100%" fill="#0a0a0a"/>
+  <rect x="24" y="24" width="352" height="252" rx="12" fill="#fafaf8"/>
+  <rect x="48" y="64" width="120" height="18" rx="4" fill="#c7af6b"/>
+  <rect x="48" y="96" width="304" height="6" rx="3" fill="#e6e1d7"/>
+  <rect x="48" y="110" width="304" height="6" rx="3" fill="#e6e1d7"/>
+  <rect x="48" y="140" width="160" height="10" rx="3" fill="#628078"/>
+  <rect x="48" y="162" width="120" height="10" rx="3" fill="#628078"/>
+  <rect x="48" y="186" width="200" height="10" rx="3" fill="#628078"/>
+  <text x="60" y="46" fill="#0a0a0a" font-family="Poppins, sans-serif" font-size="16">Billing / Invoice</text>
+</svg>
